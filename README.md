@@ -1,3 +1,5 @@
+![wharf — Multiplayer terminal apps over SSH](.github/cover.png)
+
 # ⚓ wharf
 
 **Multiplayer SSH apps in ~20 lines.** Write a [Bubble Tea](https://github.com/charmbracelet/bubbletea) model; wharf hands you verified identity, presence, and one-line broadcast to everyone else connected.
